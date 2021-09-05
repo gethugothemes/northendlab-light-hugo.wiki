@@ -1,2 +1,2 @@
-- [https://www.testlab.live/](https://gethugothemes.com/)
-- [https://www.thecommercegrind.com/](https://gethugothemes.com/shop/)
+- [https://www.testlab.live/](https://www.testlab.live/)
+- [https://www.thecommercegrind.com/](https://www.thecommercegrind.com/)
